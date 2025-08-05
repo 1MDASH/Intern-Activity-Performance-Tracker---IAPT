@@ -1,0 +1,132 @@
+/* === Admin Area Styles === */
+body {
+    background: linear-gradient(135deg, #232526 0%, #414345 100%);
+    color: #222;
+    font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+}
+h4 {
+    color: #5a4fff;
+    margin-bottom: 1.5rem;
+    letter-spacing: 1px;
+}
+.card {
+    background: #fff;
+    border-radius: 1.2rem;
+    box-shadow: 0 8px 32px 0 rgba(90, 79, 255, 0.12);
+    padding: 2rem 1.5rem;
+    margin-bottom: 2rem;
+    transition: box-shadow 0.3s, transform 0.2s;
+    border: none;
+}
+.card:hover {
+    box-shadow: 0 16px 48px 0 rgba(90, 79, 255, 0.18);
+    transform: translateY(-6px) scale(1.025);
+}
+.card-title {
+    color: #5a4fff;
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+.table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #f8f9fa;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 2px 12px 0 rgba(90, 79, 255, 0.07);
+    margin-bottom: 2rem;
+}
+.table th, .table td {
+    padding: 1rem 1.2rem;
+    text-align: left;
+    border-bottom: 1px solid #eaeaea;
+    font-size: 1rem;
+}
+.table th {
+    background: linear-gradient(90deg, #5a4fff 0%, #00c6ff 100%);
+    color: #fff;
+    font-weight: 600;
+    border: none;
+}
+.table tr:last-child td {
+    border-bottom: none;
+}
+.table tr:hover td {
+    background: #e6f0ff;
+    transition: background 0.2s;
+}
+.btn {
+    display: inline-block;
+    padding: 0.7rem 1.5rem;
+    border-radius: 1.2rem;
+    border: none;
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+    background: linear-gradient(90deg, #5a4fff 0%, #00c6ff 100%);
+    color: #fff;
+    box-shadow: 0 2px 8px 0 rgba(90, 79, 255, 0.08);
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+.btn:hover, .btn:focus {
+    background: linear-gradient(90deg, #00c6ff 0%, #5a4fff 100%);
+    transform: translateY(-2px) scale(1.04);
+    box-shadow: 0 4px 16px 0 rgba(90, 79, 255, 0.15);
+}
+.btn-primary {
+    background: linear-gradient(90deg, #5a4fff 0%, #00c6ff 100%);
+}
+.btn-success {
+    background: linear-gradient(90deg, #43e97b 0%, #38f9d7 100%);
+    color: #fff;
+}
+.btn-info {
+    background: linear-gradient(90deg, #2193b0 0%, #6dd5ed 100%);
+    color: #fff;
+}
+.btn-light {
+    background: #fff;
+    color: #5a4fff;
+    border: 2px solid #5a4fff;
+}
+.btn-light:hover, .btn-light:focus {
+    background: #00c6ff;
+    color: #fff;
+    border-color: #00c6ff;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 0.7rem 1rem;
+    border: 2px solid #5a4fff;
+    border-radius: 1rem;
+    outline: none;
+    font-size: 1rem;
+    margin-bottom: 1.2rem;
+    background: #f9f9f9;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+input:focus, textarea:focus, select:focus {
+    border-color: #00c6ff;
+    box-shadow: 0 0 0 2px #00c6ff40;
+}
+.alert {
+    background: linear-gradient(90deg, #5a4fff 0%, #00c6ff 100%);
+    color: #fff;
+    padding: 0.85rem 1.2rem;
+    border-radius: 0.9rem;
+    margin-bottom: 1.2rem;
+    text-align: center;
+    font-weight: 500;
+    animation: shake 0.2s 2;
+}
+@keyframes shake {
+    0% { transform: translateX(0);}
+    25% { transform: translateX(-5px);}
+    50% { transform: translateX(5px);}
+    75% { transform: translateX(-5px);}
+    100% { transform: translateX(0);}
+}

@@ -1,0 +1,125 @@
+/* === Intern Area Styles === */
+body {
+    background: linear-gradient(135deg, #ff6a00 0%, #ee0979 100%);
+    color: #232323;
+    font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+}
+h4 {
+    color: #ee0979;
+    margin-bottom: 1.5rem;
+    letter-spacing: 1px;
+}
+.card {
+    background: #fff;
+    border-radius: 1.2rem;
+    box-shadow: 0 8px 32px 0 rgba(238, 9, 121, 0.12);
+    padding: 2rem 1.5rem;
+    margin-bottom: 2rem;
+    transition: box-shadow 0.3s, transform 0.2s;
+    border: none;
+}
+.card:hover {
+    box-shadow: 0 16px 48px 0 rgba(238, 9, 121, 0.18);
+    transform: translateY(-6px) scale(1.025);
+}
+.card-title {
+    color: #ee0979;
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+.table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #fff8f9;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 2px 12px 0 rgba(255, 106, 0, 0.07);
+    margin-bottom: 2rem;
+}
+.table th, .table td {
+    padding: 1rem 1.2rem;
+    text-align: left;
+    border-bottom: 1px solid #f1f1f1;
+    font-size: 1rem;
+}
+.table th {
+    background: linear-gradient(90deg, #ee0979 0%, #ff6a00 100%);
+    color: #fff;
+    font-weight: 600;
+    border: none;
+}
+.table tr:last-child td {
+    border-bottom: none;
+}
+.table tr:hover td {
+    background: #fff3e6;
+    transition: background 0.2s;
+}
+.btn {
+    display: inline-block;
+    padding: 0.7rem 1.5rem;
+    border-radius: 1.2rem;
+    border: none;
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+    background: linear-gradient(90deg, #ee0979 0%, #ff6a00 100%);
+    color: #fff;
+    box-shadow: 0 2px 8px 0 rgba(255, 106, 0, 0.08);
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+.btn:hover, .btn:focus {
+    background: linear-gradient(90deg, #ff6a00 0%, #ee0979 100%);
+    transform: translateY(-2px) scale(1.04);
+    box-shadow: 0 4px 16px 0 rgba(238, 9, 121, 0.15);
+}
+.btn-info {
+    background: linear-gradient(90deg, #2193b0 0%, #6dd5ed 100%);
+    color: #fff;
+}
+.btn-light {
+    background: #fff;
+    color: #ee0979;
+    border: 2px solid #ee0979;
+}
+.btn-light:hover, .btn-light:focus {
+    background: #ff6a00;
+    color: #fff;
+    border-color: #ff6a00;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 0.7rem 1rem;
+    border: 2px solid #ee0979;
+    border-radius: 1rem;
+    outline: none;
+    font-size: 1rem;
+    margin-bottom: 1.2rem;
+    background: #f9f9f9;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+input:focus, textarea:focus, select:focus {
+    border-color: #ff6a00;
+    box-shadow: 0 0 0 2px #ff6a0040;
+}
+.alert {
+    background: linear-gradient(90deg, #ff512f 0%, #dd2476 100%);
+    color: #fff;
+    padding: 0.85rem 1.2rem;
+    border-radius: 0.9rem;
+    margin-bottom: 1.2rem;
+    text-align: center;
+    font-weight: 500;
+    animation: shake 0.2s 2;
+}
+@keyframes shake {
+    0% { transform: translateX(0);}
+    25% { transform: translateX(-5px);}
+    50% { transform: translateX(5px);}
+    75% { transform: translateX(-5px);}
+    100% { transform: translateX(0);}
+}
